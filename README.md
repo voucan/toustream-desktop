@@ -9,8 +9,6 @@ Includes:
 - Everything on the website counterpart
 - And many more features
 
-```
 This project is for educational purposes to display a concept of usage for [Vyla SDK](https://vyla.cc/sdk)
-```
 
 "boom all the blame sent to vyla 🥹✌️" Toonarch (Owner of Heartive), 2026
